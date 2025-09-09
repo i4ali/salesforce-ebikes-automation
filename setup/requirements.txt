@@ -1,0 +1,25 @@
+# Core testing dependencies
+pytest>=7.4.0
+pytest-html>=3.2.0
+pytest-xdist>=3.3.0  # For parallel test execution
+
+# Selenium and web automation
+selenium>=4.15.0
+webdriver-manager>=4.0.0
+
+# Salesforce integration
+simple-salesforce>=1.12.0
+requests>=2.31.0
+
+# Data and utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+Pillow>=10.1.0  # For screenshot handling
+
+# Development and debugging
+pytest-cov>=4.1.0
+black>=23.0.0
+flake8>=6.0.0
+
+# Optional: For advanced reporting
+allure-pytest>=2.13.0

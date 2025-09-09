@@ -1,0 +1,30 @@
+{
+  "default_org": "ebikes-course",
+  "orgs": {
+    "ebikes-course": {
+      "alias": "ebikes-course",
+      "description": "Main course org for E-bikes testing",
+      "is_scratch": true
+    }
+  },
+  "test_settings": {
+    "implicit_wait": 10,
+    "explicit_wait": 30,
+    "screenshot_on_failure": true,
+    "headless": false,
+    "browser": "chrome",
+    "window_size": {
+      "width": 1440,
+      "height": 900
+    }
+  },
+  "api_settings": {
+    "api_version": "59.0",
+    "timeout": 30,
+    "max_retries": 3
+  },
+  "urls": {
+    "login_url": "https://login.salesforce.com",
+    "test_url": "https://test.salesforce.com"
+  }
+}
